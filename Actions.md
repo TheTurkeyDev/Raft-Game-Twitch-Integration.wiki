@@ -31,7 +31,7 @@
 * set_weather: 
   * `"weather":"( the weather)"` See the weather dump in the Game Dumps folder for a list of all weather types that can be set.  
   * `"instant":boolean` If the weather switch should be instant
-*  set_time       
+* set_time       
   * `"hours": number` Sets the hour of day that it is. Values are 0-23.
   * `"minutes": number` Sets the minute of day day that it is. Values are 0-59. 
 * pickup_trash   
