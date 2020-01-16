@@ -42,3 +42,5 @@
   * `"amount": number` The number of meteors (rocks) to spawn.
   * `"radius": number` The radius around the player that the meteors can hit.
   * `"damage": int number` The amount of damage the rocks deal to the player. (Default 100)
+* push_raft : Pushes the raft in a direction
+* rotate_raft : Pushes the raft in a rotational manor
