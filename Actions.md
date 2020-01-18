@@ -43,6 +43,6 @@
   * `"radius": number` The radius around the player that the meteors can hit.
   * `"damage": int number` The amount of damage the rocks deal to the player. (Default 100)
 * **push_raft **: Pushes the raft in a direction
-  * `"force": float number` The amount of force to push the raft with. I'd recommend starting at like 200
+  * `"force": float number` The amount of force to push the raft with. I'd recommend starting at like 2000
 * **rotate_raft **: Pushes the raft in a rotational manor
-  * `"force": float number` The amount of force to push the raft with rotationally.
+  * `"force": float number` The amount of force to push the raft with rotationally. I'd recommend starting at like 50
